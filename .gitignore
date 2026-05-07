@@ -1,0 +1,20 @@
+# Python virtual environments
+venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+
+# Dataset files (ignored to avoid pushing large or sensitive files)
+*.csv
+
+# Output figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Jupyter Notebook files
+.ipynb_checkpoints/

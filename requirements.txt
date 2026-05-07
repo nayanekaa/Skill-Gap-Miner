@@ -1,0 +1,9 @@
+pandas
+numpy
+nltk
+mlxtend
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+networkx
